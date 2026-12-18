@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+
+# Field data contains GPS traces: keep it out of git.
+data/
+radar_*.csv
+
+*.jks
+*.keystore
+*.apk
+*.aab
+__pycache__/
